@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Vondo Metun Game</title>
+    
+    <!-- ধাপ ২ (খ): PWA Manifest Link -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c3e50">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- ইউআই overlay -->
+        <div id="ui-layer">
+            <div id="score">Score: 0</div>
+            <div id="lives">❤️ ❤️ ❤️</div>
+            <button id="sound-btn">🔊 Sound: ON</button>
+        </div>
+
+        <!-- গেম ক্যানভাস -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- গেম ওভার ও স্টার্ট স্ক্রিন -->
+        <div id="start-screen" class="overlay">
+            <h1>Vondo Metun Game</h1>
+            <p>🚬 ধরলে +10 | 🍎/🍌 ধরলে -1 Life</p>
+            <button id="start-btn">Play Game</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay hide">
+            <h1>Game Over!</h1>
+            <p id="final-score">Your Score: 0</p>
+            <button id="restart-btn">Play Again 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
